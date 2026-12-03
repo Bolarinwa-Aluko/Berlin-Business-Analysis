@@ -66,7 +66,7 @@ This project addresses these questions through an interactive Power BI dashboard
 
 ## 8. Dashboard Preview
 
-![Berlin Business Analysis Dashboard] https://github.com/Bolarinwa-Aluko/Berlin-Business-Analysis/blob/main/berlin%20project%20-%20Report%20%E2%80%94%20Power%20BI%20-%20Google%20Chrome%2012_3_2026%201_45_26%20PM.png
+[Berlin Business Analysis Dashboard] https://github.com/Bolarinwa-Aluko/Berlin-Business-Analysis/blob/main/berlin%20project%20-%20Report%20%E2%80%94%20Power%20BI%20-%20Google%20Chrome%2012_3_2026%201_45_26%20PM.png
 
 ## 9. Business Value
 
